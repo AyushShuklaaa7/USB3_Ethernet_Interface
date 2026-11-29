@@ -26,7 +26,7 @@ A 25 MHz ABM8G crystal provides the reference clock for both devices.
 
 ### Bottom Layer
 
-![Bottom Layer](L2.png)
+![Bottom Layer](L4.png)
 
 ---
 
