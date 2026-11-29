@@ -20,19 +20,32 @@ A 25 MHz ABM8G crystal provides the reference clock for both devices.
 
 ### Top Layer
 
-![Top Layer](PCB1.png)
+![Top Layer](L1.png)
 
 ---
 
 ### Bottom Layer
 
-![Bottom Layer](PCB2.png)
+![Bottom Layer](L2.png)
 
 ---
 
 ### 3D View
 
-![3D View](3D.png)
+![3D View](USB3_ethernet.png)
+![3D View](USB3_ethernet2.png)
+
+
+---
+
+### Satrun PCB calculations
+
+![90 ohm USB](Satrun_usb.png)
+
+![100 ohm ethernet MDI](Satrun_ethernet.png)
+
+![50 ohm rgmii](Satrun_rgmii.png)
+
 
 ---
 
